@@ -1,0 +1,15 @@
+{
+    "name": "dylano/calculator_temp",
+    "autoload": {
+        "psr-4": {
+            "Project_calculator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "DylanoNv",
+            "email": "9015493@student.zadkine.nl"
+        }
+    ],
+    "require": {}
+}
